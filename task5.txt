@@ -1,0 +1,5 @@
+-- Пункт 5. Книги, которые хочется прочитать (под логином student_52).
+-- 6 — «Пиковая дама», 19 — «Старуха Изергиль», 26 — «Бедная Лиза».
+INSERT INTO book_selection (book_id)
+VALUES (6), (19), (26)
+ON CONFLICT (book_id) DO NOTHING;
